@@ -1,6 +1,6 @@
 # OFDM transceiver
 
-[![tests](https://github.com/VedaMahi321/ofdm-transceiver/actions/workflows/tests.yml/badge.svg)](https://github.com/VedaMahi321/ofdm-transceiver/actions/workflows/tests.yml)
+[![tests](https://github.com/VedaMahi321/ofdm-transceiver/actions/workflows/tests.yml/badge.svg)](https://github.com/VedaMahi321/ofdm-transceiver/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416845.svg)](https://doi.org/10.5281/zenodo.25416845)
 
 A complete OFDM link in Python: transmitter, multipath channel with frequency offset,
 and a receiver that finds the frame, corrects the offset, estimates the channel from
