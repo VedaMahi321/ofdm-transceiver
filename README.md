@@ -8,6 +8,15 @@ pilots and equalises. Bit error rates are checked against closed-form theory.
 
 ![results](figures/ofdm.png)
 
+
+## Install
+
+```
+pip install git+https://github.com/VedaMahi321/ofdm-transceiver
+```
+
+Then `import ofdm`. To run the tests from a clone: `pip install -e .[test]` and `python -m pytest`.
+
 ## Receiver chain ([ofdm/modem.py](ofdm/modem.py))
 
 1. **Frame detection and coarse timing**: Schmidl-Cox metric M(d) = |P(d)|^2 / R(d)^2 on a preamble whose two halves repeat; first crossing of 0.7, then the plateau.

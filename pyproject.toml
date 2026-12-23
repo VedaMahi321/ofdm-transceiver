@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ofdm-transceiver"
+version = "1.0.1"
+description = "OFDM link: Schmidl-Cox timing and CFO, pilot channel estimation, ZF/MMSE, QPSK-64QAM"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Veda Prakash Mohanarangan"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+plots = ["matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/VedaMahi321/ofdm-transceiver"
+
+[tool.setuptools.packages.find]
+include = ["ofdm*"]
